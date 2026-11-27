@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio d'Essomba Ayissi Alan Robertson, analyste cybersécurité junior. Cybersécurité, réseaux, systèmes, développement web et logiciel, gestion des risques.">
-    <meta name="keywords" content="portfolio, analyste cybersécurité junior, junior cybersecurity analyst, cybersécurité, réseaux, Kali Linux, Metasploit, Nmap, développement web, Java, PHP, JavaScript, KEYCE Academy, Cameroun, Alan-ESM, Essomba Ayissi Alan Robertson">
+    <meta name="description" content="Portfolio d’Essomba Ayissi Alan Robertson, étudiant en informatique intéressé par les systèmes, les réseaux et la cybersécurité.">
+    <meta name="keywords" content="portfolio, informatique et intelligence artificielle, systèmes, réseaux, cybersécurité, Linux, Windows Server, LAN, WAN, cloud, DevOps, KEYCE, Yaoundé, Cameroun, Alan-ESM, Essomba Ayissi Alan Robertson">
     <meta name="author" content="Essomba Ayissi Alan Robertson">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Essomba Ayissi Alan Robertson | Analyste Cybersécurité Junior">
-    <meta property="og:description" content="Analyste cybersécurité junior | Junior cybersecurity analyst.">
+    <meta property="og:title" content="Essomba Ayissi Alan Robertson | Étudiant en informatique">
+    <meta property="og:description" content="Systèmes, réseaux et cybersécurité — formation et projets.">
     <meta property="og:type" content="website">
-    <title>Essomba Ayissi Alan Robertson | Analyste Cybersécurité Junior</title>
+    <title>Essomba Ayissi Alan Robertson | Informatique, systèmes et cybersécurité</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,36 +19,44 @@
     <link rel="icon" type="image/jpg" href="1.jpg">
 </head>
 <body>
-    <video class="bg-video on top" autoplay muted playsinline preload="auto" src="2.mp4"></video>
-    <video class="bg-video" muted playsinline preload="auto" src="2.mp4"></video>
-    <div class="overlay"></div>
-
+    <canvas id="ambientField" aria-hidden="true"></canvas>
+    <div class="flame-field" aria-hidden="true"><span class="flame flame-one"></span><span class="flame flame-two"></span><span class="flame flame-three"></span></div>
     <nav id="navbar">
-        <ul class="nav-links">
+        <a class="nav-brand" href="#accueil" aria-label="Accueil — Essomba Alan">AA<span>.</span></a>
+        <ul class="nav-links" id="primaryMenu">
             <li><a href="#apropos">À Propos</a></li>
             <li><a href="#competences">Compétences</a></li>
             <li><a href="#projets">Projets</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activer le thème clair" title="Changer de thème"><i class="fas fa-sun" aria-hidden="true"></i></button>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-controls="primaryMenu" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
+        </div>
     </nav>
 
-    <header>
+    <header id="accueil">
         <div class="profile-container">
             <img src="3.jpg" alt="Photo de profil d'Essomba Ayissi Alan Robertson" class="profile-pic">
         </div>
         <div class="header-content">
             <div class="header-tag">
-                <span lang="fr">Analyste Cybersécurité Junior</span>
+                <span lang="fr">Étudiant — systèmes &amp; cybersécurité</span>
                 <span class="sep">/</span>
-                <span lang="en">Junior Cybersecurity Analyst</span>
+                <span lang="en">IT Student — Systems &amp; Cybersecurity</span>
             </div>
             <h1>Essomba Ayissi<br><span class="accent-name">Alan Robertson</span></h1>
-            <h2>Étudiant en Informatique</h2>
+            <h2>Étudiant en informatique et intelligence artificielle</h2>
+            <p class="hero-summary">Je construis mes compétences en administration système et réseau, cybersécurité et développement à travers mes cours et projets pratiques.</p>
+            <div class="hero-skill-links" aria-label="Accès rapide aux compétences">
+                <a href="#competences" data-skill="4"><i class="fas fa-server" aria-hidden="true"></i> Systèmes &amp; réseaux</a>
+                <a href="#competences" data-skill="3"><i class="fas fa-shield-halved" aria-hidden="true"></i> Cybersécurité</a>
+                <a href="#competences" data-skill="2"><i class="fas fa-code" aria-hidden="true"></i> Développement web</a>
+            </div>
             <div class="school-info">
                 <div class="school-badge">
                     <i class="fas fa-university"></i>
-                    <div><span class="badge-label">École</span><span class="badge-value">KEYCE Academy</span></div>
+                    <div><span class="badge-label">École</span><span class="badge-value">KEYCE Informatique et IA</span></div>
                 </div>
                 <div class="school-badge">
                     <i class="fas fa-graduation-cap"></i>
@@ -56,7 +64,7 @@
                 </div>
                 <div class="school-badge">
                     <i class="fas fa-map-marker-alt"></i>
-                    <div><span class="badge-label">Localisation</span><span class="badge-value">Cameroun</span></div>
+                    <div><span class="badge-label">Localisation</span><span class="badge-value">Yaoundé, Cameroun</span></div>
                 </div>
             </div>
             <div class="header-cta">
@@ -78,13 +86,15 @@
             <div class="apropos-grid">
                 <div class="apropos-text-block">
                     <h2>À propos de moi</h2>
-                    <p>Étudiant en informatique à <strong>KEYCE Academy</strong> (filière <strong>RSI</strong>, Bachelor), je me spécialise en cybersécurité, réseaux et développement. Mon objectif est d'intégrer une équipe où je pourrai contribuer à la sécurisation et à la fiabilité des systèmes d'information.</p>
-                    <p>Mon parcours m'a permis d'acquérir des bases solides en administration système, réseaux, audit de sécurité, gestion des risques (ISO 2700x, EBIOS RM) ainsi qu'en développement logiciel et web, illustrées par les projets présentés ci-dessous.</p>
+                    <p>Je suis étudiant en <strong>informatique et intelligence artificielle à KEYCE</strong>, à Yaoundé. Ma formation relie programmation, systèmes, réseaux, bases de données et cybersécurité. J’apprends surtout en construisant des applications et en documentant ce que je découvre.</p>
+                    <p>J’aime transformer une idée en un outil concret : application de gestion, API, expérience web ou prototype. Mes projets m’ont fait pratiquer plusieurs langages et m’ont appris à découper un problème, organiser les données et rendre une interface compréhensible.</p>
+                    <p>Je poursuis aussi ma pratique en administration Linux et Windows Server, en cloud, en DevOps et en réseaux. Je cherche un stage ou une première expérience où je pourrai progresser, contribuer et apprendre auprès d’une équipe.</p>
                 </div>
                 <div class="apropos-stats">
-                    <div class="stat-card hud"><span class="stat-number" id="skillTotal" data-target="0">0</span><span class="stat-label">Outils &amp; technologies</span></div>
-                    <div class="stat-card hud"><span class="stat-number" id="domainTotal" data-target="0">0</span><span class="stat-label">Domaines de compétences</span></div>
-                    <div class="stat-card hud"><span class="stat-number" id="projectTotal" data-target="0">0</span><span class="stat-label">Projets réalisés</span></div>
+                    <div class="stat-card hud"><span class="stat-label">Objectif</span><span class="stat-value">Systèmes &amp; cybersécurité</span></div>
+                    <div class="stat-card hud"><span class="stat-label">Approche</span><span class="stat-value">Apprendre par la pratique</span></div>
+                    <div class="stat-card hud"><span class="stat-label">Formation</span><span class="stat-value">Informatique &amp; IA</span></div>
+                    <div class="stat-card hud"><span class="stat-label">Ville</span><span class="stat-value">Yaoundé, Cameroun</span></div>
                 </div>
             </div>
         </section>
@@ -92,20 +102,26 @@
         <section id="competences">
             <div class="section-label"><span class="section-num">02</span><span class="section-name">Compétences</span></div>
             <h2>Compétences Techniques</h2>
-            <p class="section-intro">Outils, technologies et méthodes que j'utilise, organisés par domaine d'expertise.</p>
+            <p class="section-intro">Choisis un domaine, puis un outil pour voir son explication précise. Les niveaux indicatifs reprennent les proportions de ta capture.</p>
             <div class="skills-layout">
                 <div class="skills-grid" id="skillsGrid"></div>
                 <aside class="skill-panel hud" id="skillPanel" aria-live="polite">
-                    <div class="panel-empty"><p>Choisissez un domaine ou un outil pour lire son explication.</p></div>
+                    <div class="panel-empty"><p>Sélectionne un domaine, puis un outil : chaque élément a sa propre description.</p></div>
                 </aside>
             </div>
         </section>
 
         <section id="projets">
             <div class="section-label"><span class="section-num">03</span><span class="section-name">Projets</span></div>
-            <h2>Projets Réalisés</h2>
-            <p class="section-intro">Sélection de projets académiques et personnels, avec les technologies mises en oeuvre.</p>
-            <div class="projects-container" id="projectsGrid"></div>
+            <h2>Projets sélectionnés</h2>
+            <p class="section-intro">Une sélection de projets académiques et personnels. Les dépôts donnent accès au code et aux détails techniques.</p>
+            <div class="projects-container" id="projectsGrid" aria-live="polite"></div>
+            <div class="project-controls" aria-label="Navigation des projets">
+                <button class="slide-button" id="projectPrev" type="button" aria-label="Projet précédent"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+                <span id="projectCount" aria-live="polite"></span>
+                <progress class="project-progress" id="projectProgress" max="8" value="1" aria-label="Progression dans les projets"></progress>
+                <button class="slide-button" id="projectNext" type="button" aria-label="Projet suivant"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
         </section>
 
         <section id="contact">
@@ -138,13 +154,12 @@
                 <a href="Essomba%20ayissi%20AlanCV-FR.pdf" download class="btn btn-solid"><i class="fas fa-download"></i> CV Français</a>
                 <a href="Essomba%20ayissi%20AlanCV-ENG.pdf" download class="btn"><i class="fas fa-download"></i> CV English</a>
             </div>
+            <footer>
+                <div class="footer-brand">ESM</div>
+                <p>© 2026 Essomba Ayissi Alan Robertson — KEYCE Informatique et IA</p>
+            </footer>
         </section>
     </main>
-
-    <footer>
-        <div class="footer-brand">ESM</div>
-        <p>© 2026 Essomba Ayissi Alan Robertson — KEYCE Academy</p>
-    </footer>
 
     <script src="script.js"></script>
 </body>

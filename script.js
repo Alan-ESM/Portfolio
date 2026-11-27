@@ -1,210 +1,252 @@
 const skills = [
-    { t: 'Cybersécurité & outils d’audit', i: 'fa-shield-halved', d: 'Imagine une maison pleine de portes et de fenêtres. La cybersécurité consiste à vérifier que chacune ferme bien, avant qu’un voleur ne l’essaie. Je m’entraîne à le faire sur mes propres ordinateurs, jamais sur ceux des autres.', s: [
-        ['Nmap', 'C’est comme un facteur qui frappe à toutes les portes d’une rue pour voir lesquelles s’ouvrent. Nmap regarde un ordinateur ou un réseau et dit quelles portes, appelées ports, sont ouvertes, et qui répond derrière.'],
-        ['Hydra', 'Imagine un cadenas à code. Hydra essaie les codes l’un après l’autre, très très vite. Cela montre si un mot de passe est trop facile à deviner.'],
-        ['Nikto', 'C’est un inspecteur qui visite un site web avec une liste de contrôle. Il note ce qui est cassé, trop vieux ou mal fermé, pour qu’on puisse le réparer.'],
-        ['Ettercap', 'Deux amis s’échangent des lettres, et quelqu’un se glisse au milieu pour les lire. Ettercap montre comment cela peut arriver, pour apprendre à l’empêcher.'],
-        ['Metasploit', 'Une grande boîte remplie de fausses clés qui servent à tester si une serrure fragile peut s’ouvrir. Une fois le trou prouvé, on peut le boucher.'],
-        ['MSFVenom', 'Il fabrique de tout petits programmes de test, un peu comme des clés faites sur mesure. Je m’en sers seulement en laboratoire, pour comprendre comment les attaques sont construites et comment s’en défendre.'],
-        ['Hashcat', 'Quand on enregistre un mot de passe, on le transforme en un long code brouillé. Hashcat essaie de retrouver le mot de passe à partir de ce code, et montre ainsi quels mots de passe sont trop faibles.'],
-        ['Apache', 'Un serveur web est comme un serveur de restaurant : tu demandes une page, il va la chercher et te l’apporte. Apache est l’un des plus connus, et je m’en sers pour mes tests.'],
-        ['Flask', 'Un petit kit pour construire un site ou un service avec le langage Python, sans partir de zéro. C’est comme un jeu de construction dont les pièces de base sont déjà prêtes.']
+    { t: 'Visualisation', level: 45, d: 'Création de supports clairs pour présenter des informations, des résultats ou une idée.', s: [
+        ['Microsoft PowerPoint', 'Je structure des diapositives pour présenter un sujet avec une hiérarchie visuelle et un fil conducteur.'],
+        ['Microsoft Excel', 'J’organise des données en tableaux et utilise des graphiques simples pour en faciliter la lecture.'],
+        ['Canva', 'Je compose des supports visuels en combinant modèles, texte et éléments graphiques.']
     ] },
-    { t: 'Gestion des risques', i: 'fa-scale-balanced', d: 'Avant de traverser la rue, on regarde ce qui peut arriver : une voiture, un trou. Ici, on fait pareil avec les ordinateurs et les données. On liste ce qui peut mal tourner, on juge si c’est grave, puis on décide quoi faire.', s: [
-        ['Notions ISO 2700x', 'C’est un livre de règles reconnu dans le monde entier pour bien protéger les informations d’une entreprise, comme un règlement de sécurité que tout le monde respecte.'],
-        ['EBIOS RM', 'Une méthode française pour se poser les bonnes questions : que faut-il protéger, qui pourrait vouloir l’attaquer, comment, et que faire ? C’est un plan d’enquête pour préparer la défense.'],
-        ['Bow-Tie', 'Un dessin en forme de noeud papillon. Au milieu, le problème. À gauche, ce qui peut le causer, avec des barrières pour l’empêcher. À droite, ce qu’il provoque, avec des protections pour limiter les dégâts.']
+    { t: 'Automatisation bureautique', level: 78, d: 'Utilisation des outils bureautiques pour produire des documents et automatiser des tâches répétitives.', s: [
+        ['Microsoft Office', 'Word, Excel et PowerPoint pour rédiger, analyser des tableaux et préparer des présentations.'],
+        ['WPS Office', 'Suite bureautique utilisée pour créer et modifier des documents, feuilles de calcul et présentations.'],
+        ['Macros VBA', 'Automatisation de tâches dans les applications Office à l’aide de macros VBA.']
     ] },
-    { t: 'Réseaux', i: 'fa-network-wired', d: 'Un réseau, c’est un ensemble de routes qui relient des ordinateurs pour qu’ils se parlent. J’apprends à dessiner ces routes, à donner une adresse à chaque ordinateur et à guider chaque message jusqu’à la bonne destination.', s: [
-        ['Cisco Packet Tracer', 'Un jeu de simulation où l’on construit un réseau à l’écran, avec de faux câbles, de faux routeurs et de faux ordinateurs. On peut tout tester sans rien casser dans la vraie vie.']
+    { t: 'Développement web', level: 83, d: 'Création d’interfaces et de fonctionnalités web, des pages aux traitements côté serveur.', s: [
+        ['HTML', 'Structure le contenu d’une page avec des titres, sections, formulaires et liens.'],
+        ['CSS', 'Mise en page responsive, styles visuels et états interactifs des composants web.'],
+        ['JavaScript', 'Ajout du comportement côté navigateur : événements, navigation et mises à jour de l’interface.'],
+        ['PHP', 'Traitement côté serveur pour recevoir des données de formulaires et produire des pages dynamiques.'],
+        ['React', 'Construction d’interfaces web à partir de composants réutilisables.'],
+        ['Algorithmique II', 'Étude d’algorithmes et décomposition de problèmes en étapes exécutables.'],
+        ['Git & GitHub', 'Suivi de l’historique du code avec Git et partage de dépôts avec GitHub.']
     ] },
-    { t: 'Virtualisation & systèmes', i: 'fa-server', d: 'Le système est le chef d’orchestre d’un ordinateur. La virtualisation permet de faire vivre un ordinateur entier à l’intérieur d’un autre, comme une maison dans une maison, pour essayer des choses sans risque.', s: [
-        ['VMware', 'Un logiciel qui crée des ordinateurs virtuels dans ton ordinateur. Si tu fais une bêtise dedans, tu reviens en arrière comme avec un bouton retour.'],
-        ['VirtualBox', 'Même idée que VMware, mais gratuit : un ordinateur dans l’ordinateur. Je choisis si l’ordinateur virtuel reste seul dans sa bulle ou s’il est relié aux autres.'],
-        ['Kali Linux', 'Un système rempli d’outils de détective pour la sécurité. C’est comme la mallette d’un expert qui vérifie si les serrures sont solides.'],
-        ['Ubuntu', 'Un système libre et gratuit, un peu comme Windows mais avec une autre façon de faire. On lui parle souvent avec des mots tapés, comme dans un jeu à commandes.'],
-        ['Windows 8', 'Une ancienne version de Windows que je sais installer et réparer. Elle m’aide à comprendre comment les systèmes ont évolué.'],
-        ['Windows 10/11', 'Les versions de Windows les plus utilisées aujourd’hui. Je sais les installer, les régler, créer des comptes et résoudre les pannes courantes.'],
-        ['Windows Server', 'Le Windows des grandes entreprises. Il ne sert pas à jouer mais à gérer des dizaines d’ordinateurs et de personnes : qui a le droit d’entrer, de lire, de modifier.'],
-        ['Docker', 'Une boîte fermée qui contient un programme et tout ce dont il a besoin. Où qu’on la pose, le programme marche pareil, comme une boîte-repas prête à manger. J’en connais les bases.']
+    { t: 'Cybersécurité', level: 67, d: 'Sensibilisation à l’audit et à la protection de systèmes, avec des outils utilisés uniquement dans un cadre autorisé.', s: [
+        ['Firewall', 'Étude du rôle d’un pare-feu et des règles qui contrôlent les communications réseau.'],
+        ['Nmap', 'Repérage des hôtes actifs, ports accessibles et services exposés dans un laboratoire autorisé.'],
+        ['Metasploit', 'Cadre de laboratoire pour comprendre et valider des vulnérabilités de manière contrôlée.'],
+        ['Hashcat', 'Évaluation de la résistance de mots de passe à partir de condensats, en environnement autorisé.'],
+        ['Nikto', 'Contrôle de configuration et recherche de problèmes courants sur un serveur web de test.'],
     ] },
-    { t: 'Langages & technologies', i: 'fa-code', d: 'Un langage de programmation est une façon de donner des ordres à un ordinateur, comme on donne une recette à un cuisinier très obéissant qui ne devine rien. Chaque langage est bon pour un travail différent.', s: [
-        ['Java', 'Un langage solide, utilisé dans les banques et les grandes entreprises. Il fonctionne sur presque tous les ordinateurs, comme une clé qui ouvre beaucoup de portes.'],
-        ['PHP', 'Le langage qui travaille en coulisses d’un site web. Quand tu remplis un formulaire, c’est lui qui lit ta réponse, la range et prépare la page suivante.'],
-        ['JavaScript', 'Ce qui rend une page web vivante : un bouton qui réagit, un menu qui s’ouvre, une image qui bouge. Sans lui, une page est comme une affiche collée au mur.'],
-        ['HTML', 'Le squelette d’une page web. Il dit : ici un titre, ici une image, ici un paragraphe. Comme les os d’un corps.'],
-        ['CSS', 'Les vêtements et le maquillage de la page : couleurs, tailles, positions, mouvements. C’est lui qui rend une page belle.'],
-        ['React', 'Un jeu de briques pour construire des pages web. On crée une brique bouton, une brique menu, et on les réutilise partout au lieu de tout refaire.'],
-        ['Spring Boot', 'Un kit de démarrage pour Java : la cuisine est déjà équipée, il ne reste qu’à ajouter sa propre recette.'],
-        ['API REST', 'Une manière polie de demander des choses à un service, comme commander au comptoir : je demande, on me répond, et c’est fini. Chaque demande est indépendante des précédentes.'],
-        ['Maven', 'Un assistant qui achète tous les ingrédients dont un projet Java a besoin, puis le prépare et l’emballe, sans que j’aie à courir partout.'],
-        ['C', 'L’un des plus anciens langages, très proche de la machine. On y gère soi-même la mémoire, comme conduire une voiture sans boîte automatique : plus de travail, mais on comprend comment tout marche.'],
-        ['C++', 'Le grand frère du C. Il permet en plus de fabriquer des objets, comme des moules à gâteaux qu’on réutilise pour faire autant de gâteaux qu’on veut.'],
-        ['C#', 'Un langage moderne de Microsoft, clair et pratique. On s’en sert pour les programmes Windows et pour les jeux faits avec Unity.'],
-        ['WPF', 'Une boîte à outils de Microsoft pour dessiner les fenêtres d’un programme Windows : boutons, menus, zones de texte. C’est tout le décor que voit la personne qui utilise le programme.']
+    { t: 'Administration systèmes & réseaux', level: 52, d: 'Notions d’infrastructure : systèmes, communication entre machines et environnements virtualisés.', s: [
+        ['Administration Linux III', 'Matière de formation consacrée à l’administration de systèmes Linux.'],
+        ['Windows Server II', 'Matière de formation consacrée à l’administration de serveurs Windows.'],
+        ['LAN / WAN', 'Étude des réseaux locaux et étendus et de leurs usages.'],
+        ['Cloud Computing', 'Étude des ressources et services informatiques accessibles à la demande sur le cloud.'],
+        ['DevOps', 'Découverte des pratiques qui relient développement, automatisation et livraison logicielle.'],
+        ['Cisco Packet Tracer', 'Simulation de topologies réseau et observation des échanges entre équipements.'],
+        ['VMware', 'Création et gestion de machines virtuelles pour isoler des environnements de travail.'],
+        ['VirtualBox', 'Exécution de systèmes invités dans des machines virtuelles pour les exercices.'],
+        ['Docker', 'Notions de conteneurisation pour empaqueter une application et ses dépendances.']
     ] },
-    { t: 'Développement & jeu vidéo', i: 'fa-laptop-code', d: 'Ce sont les ateliers où l’on écrit les programmes, comme le bureau d’un artiste avec ses crayons. Ils aident à écrire, à trouver les erreurs et à tester ce qu’on a fabriqué.', s: [
-        ['VS Code', 'Un carnet intelligent pour écrire du code : il colore les mots, propose des suites et souligne les fautes, comme un correcteur d’orthographe.'],
-        ['PyCharm Community', 'Un atelier de codage fait pour Python. Il aide à repérer les erreurs et à suivre pas à pas ce que fait le programme.'],
-        ['Code::Blocks', 'Un atelier gratuit pour écrire en C et en C++. Il transforme le texte que j’écris en programme que l’ordinateur peut lancer.'],
-        ['Unity', 'Un studio pour fabriquer des jeux vidéo : on place des décors et des personnages, puis on leur dit comment bouger avec du code.'],
-        ['Shaders', 'De petites recettes qui disent à l’écran de quelle couleur peindre chaque point, en tenant compte de la lumière. C’est ce qui donne aux jeux leurs néons brillants et leurs reflets.']
+    { t: 'API REST & données', level: 51, d: 'Échange de données entre applications, tests de requêtes et stockage relationnel.', s: [
+        ['API REST', 'Conception d’échanges HTTP organisés autour de ressources et de réponses structurées.'],
+        ['Flask', 'Framework Python léger utilisé pour créer des routes et services web.'],
+        ['Postman', 'Envoi de requêtes à une API et inspection des codes de réponse et des données renvoyées.'],
+        ['Insomnia', 'Organisation et exécution de requêtes HTTP pour explorer et vérifier une API.'],
+        ['SQL II', 'Matière de formation sur l’interrogation et la manipulation de bases de données relationnelles.'],
+        ['MySQL', 'Système relationnel utilisé pour stocker et interroger les données du projet Amazon-BY-ESS.'],
+        ['PostgreSQL', 'Base relationnelle adaptée au stockage structuré et aux requêtes SQL.'],
+        ['SQLite', 'Base de données embarquée utilisée par des applications desktop ou des prototypes.']
     ] },
-    { t: 'Web, déploiement & bases de données', i: 'fa-database', d: 'Pour qu’un site marche, il faut un endroit où il vit, un endroit où ranger ses informations et un moyen de le montrer au monde. Cette famille regroupe ces trois choses.', s: [
-        ['WAMP', 'Un pack qui transforme ton ordinateur Windows en petit serveur web, pour tester un site à la maison avant de le publier.'],
-        ['XAMPP', 'Le même genre de pack, mais qui marche sur plusieurs systèmes. C’est un mini-serveur d’entraînement pour ses sites.'],
-        ['PostgreSQL', 'Une immense armoire à tiroirs très bien rangée pour garder des informations, comme des noms et des notes. On retrouve n’importe quelle donnée en un instant.'],
-        ['MySQL', 'Une autre grande armoire à tiroirs, très utilisée sur Internet. Elle range les informations dans des tableaux, comme des feuilles de calcul très rapides.'],
-        ['SQLite', 'Une mini-armoire contenue dans un seul fichier, sans serveur. Parfaite pour qu’un petit programme garde ses données, comme une boîte à souvenirs.'],
-        ['FileZilla', 'Un camion de livraison de fichiers : il transporte les fichiers de ton ordinateur vers l’ordinateur où vit ton site, et inversement.'],
-        ['Vercel', 'Un service qui publie un site sur Internet. Je lui donne mon travail, et il le met à la disposition du monde entier.'],
-        ['Supabase', 'Un coffre-fort en ligne déjà construit pour garder des données, gérer les comptes des utilisateurs et stocker des fichiers, sans avoir à fabriquer le coffre soi-même.']
+    { t: 'Design', level: 63, d: 'Conception et prototypage d’écrans avant ou pendant l’implémentation d’une interface.', s: [
+        ['Figma', 'Création de maquettes d’interface et exploration de parcours utilisateur.'],
+        ['Canva', 'Conception rapide de visuels et supports de communication.']
     ] },
-    { t: 'Tests d’API', i: 'fa-vial', d: 'Une API est un guichet par lequel un programme parle à un autre. Tester une API, c’est vérifier que le guichet répond juste, vite, et ne laisse entrer que les bonnes personnes.', s: [
-        ['Postman', 'Une télécommande pour parler à une API : j’envoie une demande, je regarde la réponse et je vérifie qu’elle est correcte.'],
-        ['Insomnia', 'Une télécommande plus légère pour les mêmes tests. Elle range les demandes dans des dossiers et retient les accès pour moi.']
-    ] },
-    { t: 'Intelligence artificielle', i: 'fa-brain', d: 'Une intelligence artificielle est un programme qui a appris avec énormément d’exemples, comme un enfant qui reconnaît un chat après en avoir vu mille. On peut ensuite lui poser des questions.', s: [
-        ['Gemini', 'Le cerveau artificiel de Google : on lui écrit une question et il répond, comme un grand livre qui saurait parler. Je l’ai branché dans un logiciel pour qu’il aide à écrire.'],
-        ['IA multi-modèles', 'Plusieurs cerveaux artificiels, chacun avec ses forces. Un chef lit la question et choisit lequel doit répondre, comme un professeur qui envoie chaque question au meilleur spécialiste.'],
-        ['Commande vocale', 'Parler à l’ordinateur au lieu de taper. Il écoute, transforme les sons en mots, puis fait ce qu’on a demandé, comme un ami qui écoute un ordre.']
-    ] },
-    { t: 'Algorithmique & données', i: 'fa-diagram-project', d: 'Un algorithme est une recette : des étapes claires, dans le bon ordre, pour arriver à un résultat. Cette famille regroupe les recettes de calcul, de tri et de rangement que j’ai apprises.', s: [
-        ['Huffman', 'Une astuce pour faire tenir un texte dans une plus petite valise : les lettres les plus fréquentes reçoivent un code très court, les rares un code plus long. Le fichier devient plus petit sans rien perdre.'],
-        ['Horner', 'Une manière maligne de calculer avec des puissances de x : au lieu de tout élever d’un coup, on avance étape par étape avec des multiplications simples. C’est plus rapide et plus sûr.'],
-        ['Cardan', 'Une vieille formule pour trouver les nombres qui résolvent une équation où l’inconnue est multipliée trois fois par elle-même. Comme une carte au trésor qu’on suit pas à pas jusqu’aux solutions.'],
-        ['Tri rapide (qsort)', 'Comment ranger une pile dans l’ordre, par exemple des élèves du plus jeune au plus âgé : on choisit un repère, les plus petits vont d’un côté, les plus grands de l’autre, et on recommence dans chaque tas.'],
-        ['Mémoire dynamique', 'L’ordinateur a une grande étagère pour ranger ses données. La mémoire dynamique, c’est demander la place au moment où on en a besoin, puis la rendre quand on a fini, comme louer une case de casier.'],
-        ['Fichiers CSV', 'Un tableau écrit en texte simple : chaque ligne est une fiche et les valeurs sont séparées par des virgules. Tous les programmes savent le lire, c’est pratique pour garder des scores ou des rapports.'],
-        ['Console', 'Une fenêtre noire où l’on parle au programme avec du texte, sans boutons ni images, comme une conversation par SMS avec l’ordinateur.']
-    ] },
-    { t: 'Design & prototypage', i: 'fa-pen-ruler', d: 'Avant de construire une maison, on dessine des plans. Ici, on dessine à quoi ressemblera un site ou une application, pour que ce soit beau et facile à utiliser.', s: [
-        ['Figma', 'Un tableau à dessin en ligne pour dessiner les écrans d’une application et faire semblant de cliquer dessus, avant même qu’elle existe.'],
-        ['Canva', 'Un studio de création simple pour fabriquer des affiches, des images et des présentations à partir de modèles déjà prêts.']
-    ] },
-    { t: 'Bureautique', i: 'fa-briefcase', d: 'Ce sont les outils du bureau : écrire des lettres, faire des tableaux, présenter des idées. Avec un peu d’automatisme, ils peuvent même faire le travail répétitif à ta place.', s: [
-        ['Microsoft Office', 'Le trio Word pour écrire, Excel pour calculer et PowerPoint pour présenter. Comme un cartable avec un cahier, une calculatrice et des affiches.'],
-        ['WPS Office', 'Un cartable de bureau plus léger et gratuit, qui sait ouvrir les mêmes fichiers que Word, Excel et PowerPoint.'],
-        ['Macros VBA', 'Un petit robot qu’on installe dans Excel ou Word. On lui apprend une tâche une fois, et il la refait à l’identique autant de fois qu’on veut.']
+    { t: 'Gestion des risques', level: 63, d: 'Repérage de scénarios de risque et réflexion sur les mesures de prévention et de réduction des impacts.', s: [
+        ['ISO 2700x', 'Références et principes de gestion de la sécurité de l’information abordés en formation.'],
+        ['EBIOS RM', 'Méthode d’analyse des risques permettant de structurer les scénarios et les mesures de traitement.'],
+        ['Bow-Tie', 'Représentation des causes, barrières préventives, conséquences et mesures de protection.']
     ] }
 ];
 
 const projects = [
-    { n: 'Gravity', u: 'https://github.com/Alan-ESM/Gravity.git', d: 'Endless runner 3D cyberpunk où le joueur inverse la gravité pour courir au sol, au plafond et sur les murs. Dix héros aux pouvoirs uniques, shaders néon et gameplay mobile rapide : réflexes, stratégie et style.', t: ['Unity', 'C#', 'Shaders'] },
-    { n: 'Jarvis', u: 'https://github.com/Alan-ESM/Jarvis.git', d: 'Application desktop native pour Windows, pensée comme un assistant IA local, modulaire et extensible. Superviseur multi-modèles, recherche web, contrôle vocal, interface futuriste et accès à des dossiers autorisés avec permissions explicites.', t: ['IA multi-modèles', 'Commande vocale'] },
-    { n: 'Système de réservation', u: 'https://github.com/Alan-ESM/System-de-Reservation.git', s: 'Suspendu', d: 'Plateforme d’enregistrement pour invités : formulaire simple (nom, prénom, ville), PDF avec QR code unique, liste actualisée en temps réel et carrousel photos animé. Gestion d’événements simplifiée.', note: 'Site suspendu : l’objectif pour lequel il a été créé a été atteint.', t: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'Vercel'] },
-    { n: 'API-RESET', u: 'https://github.com/Alan-ESM/API-RESET.git', d: 'API de gestion d’étudiants et de détection de faux billets, répartie en deux branches.', b: [['ETD', 'Gestion des étudiants'], ['FB', 'Détection de faux billets']], t: ['API REST', 'Flask', 'Postman'] },
-    { n: 'Aurea', u: 'https://github.com/Alan-ESM/Aurea.git', d: 'Éditeur de documents Windows en C# et WPF : créer, ouvrir, modifier et exporter des documents, avec mise en forme, tableaux, images, IA Gemini, dictée vocale, caméra, sauvegardes SQLite, recherche, styles et publipostage.', note: 'Sécurité et tests à renforcer.', t: ['C#', 'WPF', 'SQLite', 'Gemini', 'Commande vocale'] },
-    { n: 'AyanoCrushy', u: 'https://github.com/Alan-ESM/AyanoCrushy.git', d: 'Application console en C pour gérer des étudiants : ajout, modification et suppression de profils, gestion des cours, notes et absences, puis rapports CSV. Un scénario inspiré de l’univers otaku la rend originale.', t: ['C', 'Console', 'Fichiers CSV'] },
-    { n: 'Compress-Kami', u: 'https://github.com/Alan-ESM/Compress-Kami.git', d: 'Application WPF qui compresse et décompresse des dossiers au format propriétaire .keyce grâce à l’algorithme de Huffman. Elle prend aussi en charge les fichiers ZIP et conserve l’arborescence des dossiers.', note: 'Format à tester, sécuriser et mieux documenter.', t: ['C#', 'WPF', 'Huffman'] },
-    { n: 'Devine le nombre', u: 'https://github.com/Alan-ESM/Devine-le-nombre.git', d: 'Jeu console en C# à deux modes : deviner le nombre choisi par la machine, ou lui en faire deviner un. Niveaux de difficulté, vies, indices, chronomètre et classement sauvegardé dans un fichier CSV.', t: ['C#', 'Console', 'Fichiers CSV'] },
-    { n: 'Équation du 3e degré', u: 'https://github.com/Alan-ESM/Equation-3eme-degre.git', d: 'Programme console qui résout les équations cubiques ax³+bx²+cx+d=0 avec une méthode classique et la méthode de Cardan, puis affiche les racines réelles, multiples ou complexes.', t: ['Cardan', 'Console'] },
-    { n: 'EquationHorner', u: 'https://github.com/Alan-ESM/EquationHorner.git', d: 'Programme console pédagogique en C# qui évalue un polynôme avec la méthode de Horner, à partir du degré, des coefficients et de la valeur de x.', note: 'Tests, option pour recommencer et documentation à compléter.', t: ['C#', 'Horner', 'Console'] },
-    { n: 'GestStock', u: 'https://github.com/Alan-ESM/Gest-Stock.git', d: 'Application console en C de gestion d’inventaire : afficher, ajouter, modifier, supprimer et rechercher des produits, gérer achats et quantités, calculer des statistiques et générer des factures.', t: ['C', 'Console'] },
-    { n: 'Mini_Jeu', u: 'https://github.com/Alan-ESM/Mini_Jeu--pair-ou-impair-.git', d: 'Programme console en C avec deux activités : vérifier si un nombre est pair ou impair et calculer son carré, ou saisir puis trier des nombres et des étudiants par âge.', t: ['C', 'Console', 'Mémoire dynamique', 'Tri rapide (qsort)'] }
+    { n: 'Pressa — ERP pour pressing', u: 'https://github.com/Alan-ESM/Pressa', d: 'ERP conçu pour centraliser les commandes d’un pressing, suivre leur production, gérer les stocks et piloter les finances en temps réel. Le projet met l’accent sur un accès sécurisé et une gestion utilisable à distance.', t: ['ERP', 'Commandes', 'Production', 'Stocks', 'Finances'], note: 'Projet logiciel — consulter le dépôt pour le détail des fonctions et de la sécurité.' },
+    { n: 'Amazon-BY-ESS — plateforme VOD', u: 'https://github.com/Alan-ESM/Amazon-BY-ESS', d: 'Clone pédagogique de service de streaming mêlant catalogue de films, séries, animés, K-dramas et contenus africains, profils, authentification, abonnements et interface d’administration. Le projet combine un site rendu côté serveur et une API REST.', t: ['Java 17', 'Spring Boot', 'Thymeleaf', 'MySQL', 'API REST'], note: 'Prototype pédagogique — stack indiquée d’après la description du projet.', featured: true },
+    { n: 'Jarvis', u: 'https://github.com/Alan-ESM/Jarvis', d: 'Application desktop Windows d’assistance IA, avec une architecture modulaire, des fonctions vocales et une interface dédiée.', t: ['IA multi-modèles', 'Commande vocale'], note: 'Projet personnel — consulter le dépôt pour les fonctions disponibles et leur état.' },
+    { n: 'API-RESET', u: 'https://github.com/Alan-ESM/API-RESET', d: 'Dépôt d’exercices d’API autour de la gestion d’étudiants et de la détection de faux billets.', b: [['ETD', 'Gestion des étudiants'], ['FB', 'Détection de faux billets']], t: ['API REST', 'Flask', 'Postman'], note: 'Les deux sujets sont accessibles dans leurs branches respectives.' },
+    { n: 'Gravity', u: 'https://github.com/Alan-ESM/Gravity', d: 'Jeu endless runner 3D où le joueur change la gravité pour se déplacer dans un univers cyberpunk.', t: ['Unity', 'C#', 'Shaders'], note: 'Projet personnel — consulter le dépôt pour voir les éléments réalisés.' },
+    { n: 'Système de réservation', u: 'https://github.com/Alan-ESM/System-de-Reservation', d: 'Site de réservation d’événement avec formulaire, génération de PDF et QR code, et galerie de photos.', t: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'Vercel'], note: 'Site suspendu après la fin de l’événement.' },
+    { n: 'GestStock', u: 'https://github.com/Alan-ESM/Gest-Stock', d: 'Application console en C pour gérer un inventaire : produits, quantités, opérations et factures.', t: ['C', 'Console'], note: 'Projet académique — vérifier le dépôt pour les détails d’implémentation.' },
+    { n: 'Aurea', u: 'https://github.com/Alan-ESM/Aurea', d: 'Éditeur de documents Windows en C# et WPF avec stockage SQLite et fonctions d’édition.', t: ['C#', 'WPF', 'SQLite', 'Gemini'], note: 'Projet en évolution ; sécurité et tests restent à approfondir.' }
 ];
 
-const grid = document.getElementById('skillsGrid');
+const skillsGrid = document.getElementById('skillsGrid');
 const panel = document.getElementById('skillPanel');
-
-grid.innerHTML = skills.map(({ t, i, s }, c) =>
-    `<article class="skill-card hud"><button class="skill-head" data-c="${c}"><i class="fas ${i}"></i><h3>${t}</h3></button><div class="skill-chips">${s.map(([n], j) => `<button class="chip" data-c="${c}" data-s="${j}">${n}</button>`).join('')}</div></article>`
+skillsGrid.innerHTML = skills.map(({ t, level, d, s }, c) =>
+    `<article class="skill-card hud"><button class="skill-head" data-c="${c}" aria-pressed="false"><i class="fas fa-layer-group" aria-hidden="true"></i><span class="skill-title">${t}</span></button><div class="skill-meter-row"><span class="skill-level-label">Niveau estimé</span><span class="skill-level-value">${level}%</span></div><div class="skill-meter" role="progressbar" aria-label="Niveau estimé : ${t}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${level}"><span class="skill-fill level-${level}"></span></div></article>`
 ).join('');
 
 const show = (c, j) => {
     const cat = skills[c];
-    const tool = j === null ? null : cat.s[j];
-    grid.querySelectorAll('.active').forEach(el => el.classList.remove('active'));
-    grid.querySelector(tool ? `.chip[data-c="${c}"][data-s="${j}"]` : `.skill-head[data-c="${c}"]`).classList.add('active');
-    panel.innerHTML = `<div class="panel-head"><h3>${tool ? tool[0] : cat.t}</h3><span>${tool ? cat.t : 'Domaine'}</span></div><p>${tool ? tool[1] : cat.d}</p>${tool ? '' : `<div class="panel-tags">${cat.s.map(([n], k) => `<button class="tag" data-c="${c}" data-s="${k}">${n}</button>`).join('')}</div>`}`;
+    const tool = j === undefined ? null : cat.s[j];
+    skillsGrid.querySelectorAll('.skill-head[aria-pressed="true"]').forEach(el => el.setAttribute('aria-pressed', 'false'));
+    panel.querySelectorAll('.chip[aria-pressed="true"]').forEach(el => el.setAttribute('aria-pressed', 'false'));
+    skillsGrid.querySelectorAll('.skill-card.is-active').forEach(el => el.classList.remove('is-active'));
+    const categoryButton = skillsGrid.querySelector(`.skill-head[data-c="${c}"]`);
+    categoryButton?.setAttribute('aria-pressed', 'true');
+    categoryButton?.closest('.skill-card')?.classList.add('is-active');
+    panel.innerHTML = `<div class="panel-head"><div><h3>${tool ? tool[0] : cat.t}</h3><span>${cat.t} · niveau estimé ${cat.level}%</span></div></div><p>${tool ? tool[1] : cat.d}</p><div class="skill-detail-list" aria-label="Compétences de ${cat.t}">${cat.s.map(([name], index) => `<button class="chip" data-c="${c}" data-s="${index}" aria-pressed="${index === j}">${name}</button>`).join('')}</div>`;
 };
 
-[grid, panel].forEach(el => el.addEventListener('click', ({ target }) => {
-    const b = target.closest('button[data-c]');
-    if (b) show(+b.dataset.c, b.dataset.s === undefined ? null : +b.dataset.s);
-}));
+skillsGrid.addEventListener('click', ({ target }) => {
+    const button = target.closest('button[data-c]');
+    if (button) show(Number(button.dataset.c));
+});
+panel.addEventListener('click', ({ target }) => {
+    const button = target.closest('button[data-c]');
+    if (button) show(Number(button.dataset.c), Number(button.dataset.s));
+});
+document.querySelectorAll('.hero-skill-links a[data-skill]').forEach(link => link.addEventListener('click', () => show(Number(link.dataset.skill))));
+show(2);
 
-const repo = u => u.replace(/\.git$/, '');
+const profileCard = document.querySelector('.profile-container');
+profileCard.addEventListener('pointermove', event => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const bounds = profileCard.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - .5;
+    const y = (event.clientY - bounds.top) / bounds.height - .5;
+    profileCard.style.transform = `perspective(750px) rotateZ(-2deg) rotateX(${-y * 9}deg) rotateY(${x * 10}deg)`;
+});
+profileCard.addEventListener('pointerleave', () => { profileCard.style.transform = ''; });
 
-document.getElementById('projectsGrid').innerHTML = projects.map((p, i) =>
-    `<article class="project-card hud"><div class="project-index"><span>${String(i + 1).padStart(2, '0')}</span>${p.s ? `<em class="status">${p.s}</em>` : ''}</div><h3>${p.n}</h3><p>${p.d}</p>${p.note ? `<p class="project-note">${p.note}</p>` : ''}${p.b ? `<div class="branches">${p.b.map(([k, v]) => `<a class="branch" href="${repo(p.u)}/tree/${k}" target="_blank" rel="noopener"><b>${k}</b><span>${v}</span></a>`).join('')}</div>` : ''}<div class="tags">${p.t.map(x => `<span class="tag">${x}</span>`).join('')}</div><a class="project-link" href="${repo(p.u)}" target="_blank" rel="noopener">Ouvrir le dépôt</a></article>`
-).join('');
-
-document.getElementById('skillTotal').dataset.target = skills.reduce((n, c) => n + c.s.length, 0);
-document.getElementById('domainTotal').dataset.target = skills.length;
-document.getElementById('projectTotal').dataset.target = projects.length;
+const projectsGrid = document.getElementById('projectsGrid');
+let projectIndex = 0;
+const renderProject = () => {
+    const project = projects[projectIndex];
+    projectsGrid.innerHTML = `<article class="project-card${project.featured ? ' featured' : ''}" aria-label="Projet ${projectIndex + 1} sur ${projects.length}"><div class="project-index"><span>PROJET ${String(projectIndex + 1).padStart(2, '0')}</span>${project.featured ? '<span class="featured-mark"><i class="fas fa-star" aria-hidden="true"></i> Projet récent</span>' : ''}</div><h3>${project.n}</h3><p>${project.d}</p>${project.note ? `<p class="project-note">${project.note}</p>` : ''}${project.b ? `<div class="branches">${project.b.map(([branch, title]) => `<a class="branch" href="${project.u}/tree/${encodeURIComponent(branch)}" target="_blank" rel="noopener noreferrer"><b>${branch}</b><span>${title}</span></a>`).join('')}</div>` : ''}<div class="tags">${project.t.map(tag => `<span class="tag">${tag}</span>`).join('')}</div>${project.u ? `<a class="project-link" href="${project.u}" target="_blank" rel="noopener noreferrer">Voir le dépôt <span class="sr-only">${project.n}</span></a>` : '<span class="project-link project-link-muted">Prototype pédagogique</span>'}</article>`;
+    document.getElementById('projectCount').textContent = `${String(projectIndex + 1).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}`;
+    const progress = document.getElementById('projectProgress');
+    progress.max = projects.length;
+    progress.value = projectIndex + 1;
+};
+const moveProject = direction => {
+    projectIndex = (projectIndex + direction + projects.length) % projects.length;
+    renderProject();
+};
+renderProject();
+document.getElementById('projectPrev').addEventListener('click', () => moveProject(-1));
+document.getElementById('projectNext').addEventListener('click', () => moveProject(1));
+projectsGrid.addEventListener('keydown', event => {
+    if (event.key === 'ArrowRight') moveProject(1);
+    if (event.key === 'ArrowLeft') moveProject(-1);
+});
+let touchStartX = 0;
+projectsGrid.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].screenX; }, { passive: true });
+projectsGrid.addEventListener('touchend', event => {
+    const delta = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(delta) > 55) moveProject(delta < 0 ? 1 : -1);
+}, { passive: true });
 
 const navbar = document.getElementById('navbar');
 const toggle = document.getElementById('navToggle');
-const menu = document.querySelector('.nav-links');
-
+const menu = document.getElementById('primaryMenu');
 const setMenu = open => {
     menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
     toggle.firstElementChild.className = open ? 'fas fa-xmark' : 'fas fa-bars';
 };
 
-toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
-menu.addEventListener('click', e => e.target.closest('a') && setMenu(false));
+toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
 addEventListener('scroll', () => navbar.classList.toggle('scrolled', scrollY > 80), { passive: true });
-
-const animateCounters = () => {
-    const els = [...document.querySelectorAll('.stat-number')];
-    const start = performance.now();
-    const tick = now => {
-        const p = Math.min((now - start) / 2200, 1);
-        const e = 1 - (1 - p) ** 3;
-        els.forEach(el => el.textContent = Math.round(el.dataset.target * e));
-        if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-};
 
 const reveal = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => {
     if (!isIntersecting) return;
     target.classList.add('visible');
-    if (target.id === 'apropos') animateCounters();
     reveal.unobserve(target);
 }), { threshold: 0.1 });
 
 const sections = document.querySelectorAll('section[id]');
-sections.forEach(s => {
-    s.classList.add('fade-in');
-    reveal.observe(s);
-});
+sections.forEach(section => { section.classList.add('fade-in'); reveal.observe(section); });
 
 const links = [...document.querySelectorAll('.nav-links a')];
 const spy = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => {
-    if (isIntersecting) links.forEach(a => a.classList.toggle('active', a.hash === '#' + target.id));
+    if (isIntersecting) links.forEach(link => link.classList.toggle('active', link.hash === '#' + target.id));
 }), { rootMargin: '-45% 0px -50% 0px' });
+sections.forEach(section => spy.observe(section));
 
-sections.forEach(s => spy.observe(s));
-
-const vids = [...document.querySelectorAll('.bg-video')];
-const FADE = 1200;
-let cur = 0;
-let busy = false;
-
-const crossfade = () => {
-    if (busy) return;
-    busy = true;
-    const a = vids[cur];
-    const b = vids[1 - cur];
-    a.classList.remove('top');
-    b.currentTime = 0;
-    b.classList.add('top');
-    b.play().then(() => b.classList.add('on')).catch(() => {});
-    setTimeout(() => {
-        a.classList.remove('on');
-        a.pause();
-        a.currentTime = 0;
-        cur = 1 - cur;
-        busy = false;
-    }, FADE + 150);
+const themeToggle = document.getElementById('themeToggle');
+const applyTheme = theme => {
+    document.body.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeToggle.innerHTML = `<i class="fas fa-${dark ? 'sun' : 'moon'}" aria-hidden="true"></i>`;
+    themeToggle.setAttribute('aria-label', dark ? 'Activer le thème clair' : 'Activer le thème sombre');
+    try { localStorage.setItem('portfolio-theme', theme); } catch {}
 };
+let savedTheme = null;
+try { savedTheme = localStorage.getItem('portfolio-theme'); } catch {}
+applyTheme(savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+themeToggle.addEventListener('click', () => applyTheme(document.body.dataset.theme === 'dark' ? 'light' : 'dark'));
 
-vids.forEach((v, i) => {
-    v.addEventListener('timeupdate', () => {
-        if (i === cur && v.duration && v.duration - v.currentTime <= FADE / 1000 + 0.4) crossfade();
+const pages = [{ id: 'accueil', name: 'Accueil' }, ...[...sections].map(section => ({ id: section.id, name: section.querySelector('.section-name')?.textContent.trim() || section.id }))];
+const pageRail = document.createElement('nav');
+pageRail.className = 'page-rail';
+pageRail.setAttribute('aria-label', 'Navigation entre les pages');
+pageRail.innerHTML = pages.map((page, index) => `<a href="#${page.id}" aria-label="Aller à la page ${index + 1} : ${page.name}" title="${page.name}"${index === 0 ? ' class="current" aria-current="page"' : ''}><span></span></a>`).join('');
+document.body.append(pageRail);
+const pageDots = [...pageRail.querySelectorAll('a')];
+const pageObserver = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    const index = pages.findIndex(page => page.id === target.id);
+    pageDots.forEach((dot, dotIndex) => {
+        dot.classList.toggle('current', dotIndex === index);
+        if (dotIndex === index) dot.setAttribute('aria-current', 'page');
+        else dot.removeAttribute('aria-current');
     });
-    v.addEventListener('ended', () => i === cur && crossfade());
-});
+}), { threshold: 0.55 });
+pageObserver.observe(document.getElementById('accueil'));
+sections.forEach(section => pageObserver.observe(section));
+
+const canvas = document.getElementById('ambientField');
+const context = canvas.getContext('2d');
+const pointer = { x: -1000, y: -1000 };
+let particles = [];
+const resizeField = () => {
+    const ratio = Math.min(devicePixelRatio || 1, 1.5);
+    canvas.width = innerWidth * ratio;
+    canvas.height = innerHeight * ratio;
+    canvas.style.width = `${innerWidth}px`;
+    canvas.style.height = `${innerHeight}px`;
+    context.setTransform(ratio, 0, 0, ratio, 0, 0);
+    const amount = Math.min(75, Math.max(32, Math.floor(innerWidth / 19)));
+    particles = Array.from({ length: amount }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, vx: (Math.random() - .5) * .36, vy: (Math.random() - .5) * .36, r: Math.random() * 1.7 + .7 }));
+};
+const drawField = () => {
+    context.clearRect(0, 0, innerWidth, innerHeight);
+    const dark = document.body.dataset.theme === 'dark';
+    const ink = dark ? '116, 218, 189' : '19, 128, 111';
+    particles.forEach((particle, index) => {
+        const dx = pointer.x - particle.x;
+        const dy = pointer.y - particle.y;
+        const distance = Math.hypot(dx, dy);
+        if (distance > .1 && distance < 150) { particle.vx -= dx / distance * .006; particle.vy -= dy / distance * .006; }
+        particle.x += particle.vx;
+        particle.y += particle.vy;
+        particle.vx *= .996;
+        particle.vy *= .996;
+        if (particle.x < -10) particle.x = innerWidth + 10;
+        if (particle.x > innerWidth + 10) particle.x = -10;
+        if (particle.y < -10) particle.y = innerHeight + 10;
+        if (particle.y > innerHeight + 10) particle.y = -10;
+        context.beginPath();
+        context.arc(particle.x, particle.y, particle.r, 0, Math.PI * 2);
+        context.fillStyle = `rgba(${ink}, ${distance < 170 ? .78 : .3})`;
+        context.fill();
+        for (let otherIndex = index + 1; otherIndex < particles.length; otherIndex++) {
+            const other = particles[otherIndex];
+            const link = Math.hypot(particle.x - other.x, particle.y - other.y);
+            if (link < 105) {
+                context.beginPath();
+                context.moveTo(particle.x, particle.y);
+                context.lineTo(other.x, other.y);
+                context.strokeStyle = `rgba(${ink}, ${(1 - link / 105) * .16})`;
+                context.lineWidth = .7;
+                context.stroke();
+            }
+        }
+    });
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(drawField);
+};
+addEventListener('pointermove', event => { pointer.x = event.clientX; pointer.y = event.clientY; }, { passive: true });
+addEventListener('resize', resizeField, { passive: true });
+resizeField();
+drawField();
